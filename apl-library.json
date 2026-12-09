@@ -1,20 +1,20 @@
 {
-  "name": "mkdocs_git_committers_plugin_2",
-  "package": "mkdocs-git-committers-plugin-2",
-  "version": "1.0.0",
-  "title": "مكتبة mkdocs_git_committers_plugin_2 — مكتبة mkdocs_git_committers_plugin_2 للغة APL للغة APL",
-  "description": "مكتبة mkdocs_git_committers_plugin_2 للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_git_committers_plugin_2.",
-  "entry": "mkdocs_git_committers_plugin_2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mkdocs-git-committers-plugin-2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mkdocs_git_committers_plugin_2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_git_committers_plugin_2"
+ "name": "mkdocs_git_committers_plugin_2",
+ "package": "mkdocs-git-committers-plugin-2",
+ "version": "1.0.0",
+ "title": "مكتبة mkdocs_git_committers_plugin_2 للغة APL",
+ "description": "مكتبة mkdocs_git_committers_plugin_2 للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_git_committers_plugin_2.",
+ "entry": "mkdocs_git_committers_plugin_2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mkdocs-git-committers-plugin-2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mkdocs_git_committers_plugin_2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_git_committers_plugin_2"
 }
